@@ -98,19 +98,10 @@ Priyadarshini College of Engineering and Technology, Nellore
 - Machine Learning Hackathon: Secured a **Top 10%** position among 7,000+ participants
 - LeetCode: Solved **250+ problems**
 
----
-
-## 📊 GitHub Activity
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=venky916&show_icons=true&hide_border=true&rank_icon=github)](https://github.com/venky916)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=venky916&layout=compact&hide_border=true)](https://github.com/venky916)
-
----
 
 ## 🤝 Connect With Me
 
-- 🌐 **Portfolio:** [Visit my portfolio](YOUR_PORTFOLIO_URL)
+- 🌐 **Portfolio:** [Visit my portfolio](https://portfolio-venkatesh-vert.vercel.app/)
 - 💼 **LinkedIn:** [Venkatesh Maliga](https://www.linkedin.com/in/Venkatesh-Maliga)
 - 💻 **GitHub:** [venky916](https://github.com/venky916)
 - 🧩 **LeetCode:** [Maliga Venkatesh](https://leetcode.com/u/Maliga_Venkatesh/)
